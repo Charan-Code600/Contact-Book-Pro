@@ -6,6 +6,23 @@
 </div>
 
 
+<!-- ==================== Tagline ==================== -->
+
+<div align="center">
+
+### A command-line contact manager built with Python and pandas. Add, search, update and delete contacts, and everything is saved to a CSV file between runs.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 # 📒 Contact Book Pro
