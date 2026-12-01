@@ -1,3 +1,8 @@
+
+
+
+
+
 <!-- ==================== ANIMATED BANNER ==================== -->
 
 
@@ -20,6 +25,21 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
 </p>
+
+
+<!-- ==================== Open to Freelance Work ==================== -->
+
+<p align="center">
+    <img src="https://img.shields.io/badge/Status-Open%20to%20Freelance%20Work-brightgreen?style=for-the-badge&labelColor=1a1a2e" />
+</p>
+
+
+
+
+
+
+
+
 
 
 
