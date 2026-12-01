@@ -1,4 +1,9 @@
+<!-- ==================== ANIMATED BANNER ==================== -->
 
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0f2027,100:2c5364&height=160&section=header&text=Contact%20Book%20Pro&fontSize=44&fontColor=FFB800&animation=scaleIn&fontAlignY=42&desc=Python%20%7C%20Pandas%20%7C%20CSV%20Storage&descSize=18&descAlignY=68" width="100%"/>
+</div>
 
 
 
