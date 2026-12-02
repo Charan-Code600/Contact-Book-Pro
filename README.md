@@ -122,7 +122,11 @@
 ![1 Overview](https://img.shields.io/badge/1-Overview-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
 
+<div align="center">
 
+### Keeping phone numbers in a notebook or scattered across chats makes them hard to find and easy to lose. This project is a small contact book that runs in the terminal: you can add, view, search, update and delete contacts, and every change is saved to a CSV file, so the data is still there the next time you run it. It was built to practise dictionaries, file storage with pandas, input validation and menu-driven programs.
+
+</div>
 
 
 
