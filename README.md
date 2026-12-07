@@ -137,6 +137,28 @@
 
 
 
+<!-- ==================== Demo ==================== -->
+
+<a id="demo"></a>
+
+![2 Demo](https://img.shields.io/badge/2-Demo-FFB800?style=for-the-badge&labelColor=1a1a2e)
+
+<div align="center">
+<i>Real output from two runs. In the first, contacts are added, a duplicate name and a short number are rejected, then one contact is searched, one updated and one deleted. In the second run, the saved contacts load again from the CSV file.</i>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
