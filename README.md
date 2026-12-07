@@ -148,7 +148,126 @@
 </div>
 
 
+```
 
+           ╔══════════════════════════════════╗
+           ║       CONTACT BOOK PRO           ║
+           ╚══════════════════════════════════╝
+
+**********************************************************
+
+        Add Contact                     Enter  →  1
+        Show Contacts                   Enter  →  2
+        Search Contact                  Enter  →  3
+        Update Contact                  Enter  →  4
+        Delete Contact                  Enter  →  5
+        Total Contacts                  Enter  →  6
+        Exit                            Enter  →  7
+
+***********************************************************
+
+
+Choose: 1
+------------------------------------
+Add name: Rahul Sharma
+Add Number: 1468759455
+✅ Contact 'Rahul Sharma' added & saved!
+------------------------------------
+
+Choose: Priya Patil
+❌ Invalid option! Choose between 1-7.
+
+Choose: 1
+------------------------------------
+Add name: Priya Patil
+Add Number: 7896587855
+✅ Contact 'Priya Patil' added & saved!
+------------------------------------
+
+Choose: 1
+------------------------------------
+Add name: Amit Verma
+Add Number: 5623489578
+✅ Contact 'Amit Verma' added & saved!
+------------------------------------
+
+Choose: 1
+------------------------------------
+Add name: rahul sharma
+⚠️  'Rahul Sharma' already exists with number 1468759455
+Overwrite it? (yes/no): no
+❌ Cancelled.
+------------------------------------
+
+Choose: 1
+------------------------------------
+Add name: Neha Joshi
+Add Number: 123
+❌ Invalid number! Must be digits only, at least 7 digits.
+------------------------------------
+
+Choose: 2
+------------------------------------
+Name: Rahul Sharma  |  Number: 1468759455
+Name: Priya Patil  |  Number: 7896587855
+Name: Amit Verma  |  Number: 5623489578
+------------------------------------
+
+Choose: 3
+------------------------------------
+Search contact name: priya patil
+✅ Priya Patil: 7896587855
+------------------------------------
+
+Choose: 4
+------------------------------------
+Which contact to update?: rahul
+❌ Contact not found!
+------------------------------------
+
+Choose: 4
+------------------------------------
+Which contact to update?: rahul sharma
+New Number: 1589756985
+✅ 'Rahul Sharma' updated!
+------------------------------------
+
+Choose: 5
+------------------------------------
+Delete contact name: amit verma
+Are you sure you want to delete 'Amit Verma'? (yes/no): yes
+✅ 'Amit Verma' deleted!
+------------------------------------
+
+Choose: 2
+------------------------------------
+Name: Rahul Sharma  |  Number: 1589756985
+Name: Priya Patil  |  Number: 7896587855
+------------------------------------
+
+Choose: 6
+------------------------------------
+📇 Total Contacts: 2
+------------------------------------
+
+Choose: 7
+
+👋 Bye!
+
+# ---------- program started again (banner not repeated) ----------
+
+✅ 2 contact(s) loaded!
+
+Choose: 2
+------------------------------------
+Name: Rahul Sharma  |  Number: 1589756985
+Name: Priya Patil  |  Number: 7896587855
+------------------------------------
+
+Choose: 7
+
+👋 Bye!
+```
 
 
 
