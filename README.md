@@ -288,7 +288,18 @@ Choose: 7
 <div align="center">
 
 
+| Feature | What it does |
+|:--|:--|
+| ➕ **Add Contacts** | Saves a name and a number, and asks before overwriting a name that already exists |
+| 📋 **Show All** | Lists every saved contact |
+| 🔍 **Search** | Finds a contact by its full name, ignoring upper or lower case |
+| ✏️ **Update** | Changes a contact's number using the same case-insensitive lookup |
+| 🗑️ **Safe Delete** | Asks `yes` or `no` before removing a contact |
+| 📇 **Total Count** | Shows how many contacts are saved |
+| ✅ **Number Validation** | Accepts digits only, with at least 7 digits |
+| 💾 **Auto Save and Load** | Every change is written to `contacts.csv` and loaded on the next run. Numbers are kept as text, so leading zeros stay |
 
+</div>
 
 
 
