@@ -343,7 +343,13 @@ Choose: 7
 
 
 
+<!-- ==================== Installation ==================== -->
 
+<a id="installation"></a>
+
+![5 Installation](https://img.shields.io/badge/5-Installation-FFB800?style=for-the-badge&labelColor=1a1a2e)
+
+<div align="center">
 
 
 
