@@ -380,7 +380,11 @@ If `python` is not recognised on your system, use `python3 contact_book_pro.py` 
 > **Note:** `contacts.csv` is created automatically when you add your first contact. It is saved in the folder you run the program from, so run it from inside the project folder.
 
 
+<!-- ==================== GLOWING DIVIDER ==================== -->
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
+</p>
 
 
 
