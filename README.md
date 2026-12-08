@@ -322,7 +322,15 @@ Choose: 7
 
 
 
+| Layer | Technology | Used for |
+|:------|:-----------|:---------|
+| **Language** | ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white) | Core logic and the command-line menu |
+| **Library** | ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) | Reading and writing `contacts.csv` |
+| **Standard Library** | ![os](https://img.shields.io/badge/Standard%20Library-4B8BBE?style=flat-square) | `os`, to check whether `contacts.csv` exists |
+| **Storage** | ![CSV](https://img.shields.io/badge/Storage-contacts.csv-2B2B2B?style=flat-square) | Keeping contacts between runs |
+| **Concepts** | Dictionaries · File handling · Input validation · Exception handling · Loops · Functions | Practised throughout the program |
 
+</div>
 
 
 
