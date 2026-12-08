@@ -353,6 +353,31 @@ Choose: 7
 
 
 
+**Requirements:** Python 3.x and the `pandas` library.
+
+</div>
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/Charan-Code600/Contact-Book-Pro.git
+
+# 2. Open the project folder
+cd Contact-Book-Pro
+
+# 3. Install pandas
+pip install pandas
+
+# 4. Run the program
+python contact_book_pro.py
+```
+
+<div align="center">
+
+If `python` is not recognised on your system, use `python3 contact_book_pro.py` instead.
+
+</div>
+
+> **Note:** `contacts.csv` is created automatically when you add your first contact. It is saved in the folder you run the program from, so run it from inside the project folder.
 
 
 
