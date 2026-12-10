@@ -398,6 +398,27 @@ If `python` is not recognised on your system, use `python3 contact_book_pro.py` 
 <div align="center">
 
 
+| Step | What to do |
+|:----:|:-----------|
+| 1 | Run the program. If a `contacts.csv` file exists, the saved contacts load automatically |
+| 2 | Enter `1` to add a contact: type a name and a number (digits only, at least 7) |
+| 3 | If the name already exists, the program shows the old number and asks before overwriting |
+| 4 | Enter `2` to show all contacts, or `3` to search by full name (upper or lower case both work) |
+| 5 | Enter `4` to update: type the full name, then the new number |
+| 6 | Enter `5` to delete: type the full name, then confirm with `yes` |
+| 7 | Enter `6` for the total count or `7` to exit. Every change is saved immediately |
+
+</div>
+
+**How the data is stored** (`contacts.csv`):
+
+```csv
+Name,Number
+Rahul Sharma,1589756985
+Priya Patil,7896587855
+```
+
+The `Number` column is read and written as text, so a number that starts with `0` keeps its zero.
 
 
 
