@@ -10,13 +10,11 @@
   <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0f2027,100:2c5364&height=160&section=header&text=Contact%20Book%20Pro&fontSize=44&fontColor=FFB800&animation=scaleIn&fontAlignY=42&desc=Python%20%7C%20Pandas%20%7C%20CSV%20Storage&descSize=18&descAlignY=68" width="100%"/>
 </div>
 
-
 <!-- ==================== Tagline ==================== -->
 
 <div align="center">
 
 ### A command-line contact manager built with Python and pandas. Add, search, update and delete contacts, and everything is saved to a CSV file between runs.
-
 
 </div>
 
@@ -32,7 +30,6 @@
 <p align="center">
     <img src="https://img.shields.io/badge/Status-Open%20to%20Freelance%20Work-brightgreen?style=for-the-badge&labelColor=1a1a2e" />
 </p>
-
 
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
@@ -73,9 +70,6 @@
 
 </div>
 
-
-
-
 <div align="center">
 <table>
 <tr><td align="left">
@@ -104,15 +98,11 @@
 </table>
 </div>
 
-
-
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
 </p>
-
-
 
 
 <!-- ==================== Overview ==================== -->
@@ -121,20 +111,17 @@
 
 ![1 Overview](https://img.shields.io/badge/1-Overview-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
-
 <div align="center">
 
 ### Keeping phone numbers in a notebook or scattered across chats makes them hard to find and easy to lose. This project is a small contact book that runs in the terminal: you can add, view, search, update and delete contacts, and every change is saved to a CSV file, so the data is still there the next time you run it. It was built to practise dictionaries, file storage with pandas, input validation and menu-driven programs.
 
 </div>
 
-
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
 </p>
-
 
 
 <!-- ==================== Demo ==================== -->
@@ -146,7 +133,6 @@
 <div align="center">
 <i>Real output from two runs. In the first, contacts are added, a duplicate name and a short number are rejected, then one contact is searched, one updated and one deleted. In the second run, the saved contacts load again from the CSV file.</i>
 </div>
-
 
 ```
 
@@ -269,14 +255,11 @@ Choose: 7
 👋 Bye!
 ```
 
-
-
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
 </p>
-
 
 
 <!-- ==================== Features ==================== -->
@@ -286,7 +269,6 @@ Choose: 7
 ![3 Features](https://img.shields.io/badge/3-Features-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
 <div align="center">
-
 
 | Feature | What it does |
 |:--|:--|
@@ -301,15 +283,11 @@ Choose: 7
 
 </div>
 
-
-
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
 </p>
-
-
 
 
 <!-- ==================== Tech Stack ==================== -->
@@ -319,8 +297,6 @@ Choose: 7
 ![4 Tech Stack](https://img.shields.io/badge/4-Tech%20Stack-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
 <div align="center">
-
-
 
 | Layer | Technology | Used for |
 |:------|:-----------|:---------|
@@ -332,15 +308,11 @@ Choose: 7
 
 </div>
 
-
-
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
 </p>
-
-
 
 
 <!-- ==================== Installation ==================== -->
@@ -350,8 +322,6 @@ Choose: 7
 ![5 Installation](https://img.shields.io/badge/5-Installation-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
 <div align="center">
-
-
 
 **Requirements:** Python 3.x and the `pandas` library.
 
@@ -379,14 +349,11 @@ If `python` is not recognised on your system, use `python3 contact_book_pro.py` 
 
 > **Note:** `contacts.csv` is created automatically when you add your first contact. It is saved in the folder you run the program from, so run it from inside the project folder.
 
-
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
 </p>
-
-
 
 
 <!-- ==================== How to Use ==================== -->
@@ -396,7 +363,6 @@ If `python` is not recognised on your system, use `python3 contact_book_pro.py` 
 ![6 How to Use](https://img.shields.io/badge/6-How%20to%20Use-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
 <div align="center">
-
 
 | Step | What to do |
 |:----:|:-----------|
@@ -420,7 +386,6 @@ Priya Patil,7896587855
 
 The `Number` column is read and written as text, so a number that starts with `0` keeps its zero.
 
-
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
 <p align="center">
@@ -428,14 +393,11 @@ The `Number` column is read and written as text, so a number that starts with `0
 </p>
 
 
-
-
 <!-- ==================== Project Structure ==================== -->
 
 <a id="project-structure"></a>
 
 ![7 Project Structure](https://img.shields.io/badge/7-Project%20Structure-FFB800?style=for-the-badge&labelColor=1a1a2e)
-
 
 ```text
 Contact-Book-Pro/
@@ -464,6 +426,24 @@ Contact-Book-Pro/
 - **Clear input checks:** an empty name, a short or non-digit number and a wrong menu option each show a clear message
 - **Damaged file handling:** if `contacts.csv` cannot be read or its columns are missing, the program warns and starts empty instead of crashing
 
+<!-- ==================== GLOWING DIVIDER ==================== -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
+</p>
+
+
+<!-- ==================== Future Improvements ==================== -->
+
+<a id="future-improvements"></a>
+
+![9 Future Improvements](https://img.shields.io/badge/9-Future%20Improvements-FFB800?style=for-the-badge&labelColor=1a1a2e)
+
+- [ ] Search by part of a name, so "rahul" finds "Rahul Sharma"
+- [ ] Accept numbers with a `+` country code, spaces or dashes
+- [ ] Sort contacts alphabetically when showing them
+- [ ] Keep a backup copy instead of overwriting when `contacts.csv` cannot be read
+- [ ] Add more fields such as email and address
 
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
@@ -472,7 +452,23 @@ Contact-Book-Pro/
 </p>
 
 
+<!-- ==================== Author ==================== -->
 
+<a id="author"></a>
+
+![10 Author](https://img.shields.io/badge/10-Author-FFB800?style=for-the-badge&labelColor=1a1a2e)
+
+<div align="center">
+
+## Charan Aade
+Python & Data Analysis Developer
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/charanaade)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Charan-Code600)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:charanade66@gmail.com)
+[![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/charan_aade)
+[![Upwork](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ddc7e0a0b3bb9098)
+</div>
 
 
 
