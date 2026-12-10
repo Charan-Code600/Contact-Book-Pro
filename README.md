@@ -430,6 +430,13 @@ The `Number` column is read and written as text, so a number that starts with `0
 
 
 
+<!-- ==================== Project Structure ==================== -->
+
+<a id="project-structure"></a>
+
+![7 Project Structure](https://img.shields.io/badge/7-Project%20Structure-FFB800?style=for-the-badge&labelColor=1a1a2e)
+
+
 
 
 
