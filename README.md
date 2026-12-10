@@ -437,6 +437,32 @@ The `Number` column is read and written as text, so a number that starts with `0
 ![7 Project Structure](https://img.shields.io/badge/7-Project%20Structure-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
 
+```text
+Contact-Book-Pro/
+├── contact_book_pro.py   # Main program
+├── contacts.csv          # Created on the first save (not included in the repository)
+└── README.md             # Project documentation
+```
+
+<!-- ==================== GLOWING DIVIDER ==================== -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
+</p>
+
+
+<!-- ==================== Key Highlights ==================== -->
+
+<a id="key-highlights"></a>
+
+![8 Key Highlights](https://img.shields.io/badge/8-Key%20Highlights-FFB800?style=for-the-badge&labelColor=1a1a2e)
+
+- **Data stays between runs:** every add, update and delete is saved to the CSV file at once
+- **Leading zeros are safe:** numbers are read and written as text, not as integers
+- **Duplicate protection:** adding a name that exists in any letter case asks before overwriting
+- **Safe deletion:** a contact is removed only after you confirm with `yes`
+- **Clear input checks:** an empty name, a short or non-digit number and a wrong menu option each show a clear message
+- **Damaged file handling:** if `contacts.csv` cannot be read or its columns are missing, the program warns and starts empty instead of crashing
 
 
 
