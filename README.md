@@ -465,7 +465,11 @@ Contact-Book-Pro/
 - **Damaged file handling:** if `contacts.csv` cannot be read or its columns are missing, the program warns and starts empty instead of crashing
 
 
+<!-- ==================== GLOWING DIVIDER ==================== -->
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
+</p>
 
 
 
